@@ -7,7 +7,6 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ### Deprecated
 
@@ -16,6 +15,12 @@
 ### Fixed
 
 ### Security
+
+## [7.2.1] - 2026-12-06
+
+### Changed
+
+- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ## [7.2.0] - 2026-11-08
 
@@ -457,7 +462,8 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/ChrisCarini/jetbrains-sdk-cleaner/compare/v7.2.0...HEAD
+[Unreleased]: https://github.com/ChrisCarini/jetbrains-sdk-cleaner/compare/v7.2.1...HEAD
+[7.2.1]: https://github.com/ChrisCarini/jetbrains-sdk-cleaner/compare/v7.2.0...v7.2.1
 [7.2.0]: https://github.com/ChrisCarini/jetbrains-sdk-cleaner/compare/v7.1.5...v7.2.0
 [7.1.5]: https://github.com/ChrisCarini/jetbrains-sdk-cleaner/compare/v7.1.4...v7.1.5
 [7.1.4]: https://github.com/ChrisCarini/jetbrains-sdk-cleaner/compare/v7.1.3...v7.1.4
